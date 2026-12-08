@@ -1668,17 +1668,17 @@ season,team,out_player,out_pos,metric,beneficiary,benef_pos,share_with,share_wit
 2026,CLE,Denzel Boston,WR,targets,Tylan Wallace,WR,0.0371,0.1622,0.1251,4,1
 2026,CLE,Denzel Boston,WR,targets,Jerry Jeudy,WR,0.1157,0.2162,0.1005,10,1
 2026,CLE,Denzel Boston,WR,targets,KC Concepcion,WR,0.197,0.2162,0.0192,11,1
-2026,DAL,Tyler Goodson,RB,carries,Dak Prescott,QB,0.102,0.1287,0.0267,6,4
+2026,DAL,Tyler Goodson,RB,carries,Dak Prescott,QB,0.102,0.1326,0.0306,6,5
 2026,DAL,Tyler Goodson,RB,carries,KaVontae Turpin,WR,0.0333,0.0463,0.013,1,4
-2026,DAL,Tyler Goodson,RB,targets,George Pickens,WR,0.2023,0.3208,0.1184,6,4
+2026,DAL,Tyler Goodson,RB,targets,George Pickens,WR,0.2023,0.2936,0.0913,6,5
 2026,DAL,Tyler Goodson,RB,targets,Jake Ferguson,TE,0.0844,0.129,0.0446,6,1
-2026,DAL,Tyler Goodson,RB,targets,Luke Schoonmaker,TE,0.0238,0.0347,0.0109,2,2
+2026,DAL,Tyler Goodson,RB,targets,Luke Schoonmaker,TE,0.0238,0.0355,0.0117,2,3
 2026,DAL,George Pickens,WR,carries,Tyler Goodson,RB,0.1788,0.3636,0.1848,5,1
-2026,DAL,George Pickens,WR,targets,CeeDee Lamb,WR,0.3228,0.4706,0.1478,11,1
-2026,DAL,George Pickens,WR,targets,Javonte Williams,RB,0.0878,0.1471,0.0593,10,1
+2026,DAL,George Pickens,WR,targets,CeeDee Lamb,WR,0.3237,0.4706,0.1469,12,1
+2026,DAL,George Pickens,WR,targets,Javonte Williams,RB,0.0899,0.1471,0.0571,11,1
 2026,DAL,George Pickens,WR,targets,Jonathan Mingo,WR,0.0528,0.0882,0.0354,4,1
-2026,DAL,George Pickens,WR,targets,Brevyn Spann-Ford,TE,0.0662,0.0882,0.0221,10,1
-2026,DAL,Jake Ferguson,TE,targets,George Pickens,WR,0.209,0.3417,0.1326,8,3
+2026,DAL,George Pickens,WR,targets,Brevyn Spann-Ford,TE,0.0703,0.0882,0.018,11,1
+2026,DAL,Jake Ferguson,TE,targets,George Pickens,WR,0.209,0.3025,0.0935,8,4
 2026,DEN,J.K. Dobbins,RB,carries,Cody Schrader,RB,0.0312,0.2692,0.238,1,1
 2026,DEN,J.K. Dobbins,RB,carries,Jonah Coleman,RB,0.5358,0.5769,0.0412,5,1
 2026,DEN,J.K. Dobbins,RB,targets,Jonah Coleman,RB,0.1241,0.25,0.1259,5,1
@@ -2299,39 +2299,43 @@ season,team,out_player,out_pos,metric,beneficiary,benef_pos,share_with,share_wit
 2026,PIT,Roman Wilson,WR,targets,Rico Dowdle,RB,0.0836,0.124,0.0403,5,3
 2026,PIT,Roman Wilson,WR,targets,Darnell Washington,TE,0.0862,0.1248,0.0386,7,4
 2026,SEA,Rashid Shaheed,WR,carries,Jadarian Price,RB,0.336,0.4132,0.0771,5,2
-2026,SEA,Rashid Shaheed,WR,carries,AJ Barner,TE,0.0491,0.1,0.0509,2,1
-2026,SEA,Rashid Shaheed,WR,carries,Sam Darnold,QB,0.0553,0.1053,0.0499,6,1
+2026,SEA,Rashid Shaheed,WR,carries,Sam Darnold,QB,0.0509,0.1053,0.0544,7,1
+2026,SEA,Rashid Shaheed,WR,carries,AJ Barner,TE,0.0571,0.1,0.0429,3,1
 2026,SEA,Rashid Shaheed,WR,targets,Tory Horton,WR,0.065,0.1536,0.0885,4,2
 2026,SEA,Rashid Shaheed,WR,targets,Jadarian Price,RB,0.0655,0.1286,0.0631,5,2
 2026,SEA,Velus Jones Jr.,RB,carries,Jadarian Price,RB,0.358,0.5263,0.1683,3,1
-2026,SEA,Velus Jones Jr.,RB,carries,Sam Darnold,QB,0.0553,0.1053,0.0499,6,1
+2026,SEA,Velus Jones Jr.,RB,carries,Sam Darnold,QB,0.0509,0.1053,0.0544,7,1
 2026,SEA,Velus Jones Jr.,RB,targets,Tory Horton,WR,0.065,0.2,0.135,4,1
 2026,SEA,Velus Jones Jr.,RB,targets,Jadarian Price,RB,0.0639,0.1143,0.0504,3,1
-2026,SEA,Emanuel Wilson,RB,carries,Zach Charbonnet,RB,0.4246,0.6125,0.1879,2,2
+2026,SEA,Emanuel Wilson,RB,carries,Zach Charbonnet,RB,0.47,0.6125,0.1425,3,2
 2026,SEA,Emanuel Wilson,RB,carries,Drew Lock,QB,0.0571,0.0938,0.0366,2,1
-2026,SEA,Emanuel Wilson,RB,carries,Sam Darnold,QB,0.0595,0.08,0.0205,6,1
-2026,SEA,Emanuel Wilson,RB,targets,Jaxon Smith-Njigba,WR,0.3606,0.4608,0.1002,9,2
-2026,SEA,Emanuel Wilson,RB,targets,AJ Barner,TE,0.1348,0.2132,0.0785,9,2
-2026,SEA,Emanuel Wilson,RB,targets,Zach Charbonnet,RB,0.0929,0.125,0.0321,2,1
-2026,SEA,Emanuel Wilson,RB,targets,Cooper Kupp,WR,0.1155,0.1336,0.0181,9,2
+2026,SEA,Emanuel Wilson,RB,carries,Sam Darnold,QB,0.0545,0.08,0.0255,7,1
+2026,SEA,Emanuel Wilson,RB,targets,Jaxon Smith-Njigba,WR,0.3476,0.4608,0.1132,10,2
+2026,SEA,Emanuel Wilson,RB,targets,AJ Barner,TE,0.1367,0.2132,0.0766,10,2
+2026,SEA,Emanuel Wilson,RB,targets,Cooper Kupp,WR,0.1116,0.1336,0.0219,10,2
+2026,SEA,Emanuel Wilson,RB,targets,Zach Charbonnet,RB,0.1132,0.125,0.0118,3,1
+2026,SEA,Zach Charbonnet,RB,carries,Emanuel Wilson,RB,0.3415,0.5272,0.1858,1,7
 2026,SEA,Zach Charbonnet,RB,carries,George Holani,RB,0.0526,0.1916,0.139,1,7
-2026,SEA,Zach Charbonnet,RB,targets,Rashid Shaheed,WR,0.0797,0.1462,0.0665,2,7
 2026,SEA,Zach Charbonnet,RB,targets,George Holani,RB,0.0286,0.0772,0.0487,1,6
-2026,SEA,George Holani,RB,carries,Zach Charbonnet,RB,0.4914,0.6,0.1086,3,1
-2026,SEA,George Holani,RB,carries,Sam Darnold,QB,0.0595,0.08,0.0205,6,1
-2026,SEA,George Holani,RB,targets,AJ Barner,TE,0.1389,0.25,0.1111,10,1
-2026,SEA,George Holani,RB,targets,Cooper Kupp,WR,0.1098,0.2083,0.0985,10,1
-2026,SEA,George Holani,RB,targets,Zach Charbonnet,RB,0.0929,0.125,0.0321,2,1
+2026,SEA,Zach Charbonnet,RB,targets,Rashid Shaheed,WR,0.13,0.1462,0.0161,3,7
+2026,SEA,George Holani,RB,carries,Zach Charbonnet,RB,0.4914,0.5805,0.0891,3,2
+2026,SEA,George Holani,RB,targets,AJ Barner,TE,0.1389,0.2019,0.063,10,2
+2026,SEA,George Holani,RB,targets,Velus Jones Jr.,RB,0.0213,0.0769,0.0556,1,1
+2026,SEA,George Holani,RB,targets,Zach Charbonnet,RB,0.0929,0.1394,0.0466,2,2
+2026,SEA,George Holani,RB,targets,Cooper Kupp,WR,0.1098,0.1426,0.0328,10,2
 2026,SEA,Tory Horton,WR,carries,George Holani,RB,0.1447,0.381,0.2362,7,1
 2026,SEA,Tory Horton,WR,carries,Jadarian Price,RB,0.3384,0.4762,0.1378,6,1
-2026,SEA,Tory Horton,WR,targets,Jaxon Smith-Njigba,WR,0.3708,0.4583,0.0875,10,1
+2026,SEA,Tory Horton,WR,targets,Jaxon Smith-Njigba,WR,0.3581,0.4583,0.1002,11,1
 2026,SEA,Tory Horton,WR,targets,Brady Russell,RB,0.0222,0.0833,0.0611,1,1
-2026,SEA,Jadarian Price,RB,carries,Emanuel Wilson,RB,0.3734,0.6426,0.2692,3,4
+2026,SEA,Tory Horton,WR,targets,Cooper Kupp,WR,0.1144,0.125,0.0106,11,1
+2026,SEA,Jadarian Price,RB,carries,Emanuel Wilson,RB,0.3734,0.5824,0.209,3,5
+2026,SEA,Jadarian Price,RB,carries,Zach Charbonnet,RB,0.5185,0.561,0.0424,4,1
 2026,SEA,Jadarian Price,RB,carries,Rashid Shaheed,WR,0.025,0.0515,0.0265,1,2
-2026,SEA,Jadarian Price,RB,carries,AJ Barner,TE,0.0625,0.0732,0.0107,2,1
-2026,SEA,Jadarian Price,RB,targets,Emanuel Wilson,RB,0.0385,0.0831,0.0446,1,4
+2026,SEA,Jadarian Price,RB,carries,AJ Barner,TE,0.0625,0.0732,0.0107,2,2
+2026,SEA,Jadarian Price,RB,targets,Zach Charbonnet,RB,0.1036,0.1538,0.0503,3,1
+2026,SEA,Jadarian Price,RB,targets,Rashid Shaheed,WR,0.1163,0.1663,0.05,5,5
+2026,SEA,Jadarian Price,RB,targets,Emanuel Wilson,RB,0.0385,0.0819,0.0434,1,5
 2026,SEA,Jadarian Price,RB,targets,George Holani,RB,0.055,0.0907,0.0358,4,3
-2026,SEA,Jadarian Price,RB,targets,Rashid Shaheed,WR,0.1163,0.1502,0.0338,5,4
 2026,SF,Mike Evans,WR,carries,Kaelon Black,RB,0.2541,0.392,0.1379,9,3
 2026,SF,Mike Evans,WR,carries,Deebo Samuel Sr.,WR,0.0899,0.1034,0.0136,7,1
 2026,SF,Mike Evans,WR,carries,Jacob Cowing,WR,0.0303,0.0435,0.0132,1,1
