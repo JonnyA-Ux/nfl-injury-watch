@@ -4510,3 +4510,59 @@ season,week,team,full_name,position,report_primary_injury,report_status,practice
 2026,14,WAS,Jayden Daniels,QB,,None,Ankle,Hand,Full Participation in Practice,False,Ankle + Hand,0,False,0,0,WAS|Jayden Daniels
 2026,14,WAS,Esa Pole,T,,None,Not injury related - personal matter,,Did Not Participate In Practice,True,none listed,0,True,0,0,WAS|Esa Pole
 2026,14,WAS,Antonio Williams,WR,Knee,Out,Knee,,Did Not Participate In Practice,False,Knee,2,False,3,8,WAS|Antonio Williams
+2026,15,BUF,Greg Rousseau,LB,,None,Knee,,Limited Participation in Practice,False,Knee,1,False,0,1,BUF|Greg Rousseau
+2026,15,BUF,Keleki Latu,TE,,None,Thumb,,Did Not Participate In Practice,False,Thumb,2,False,0,2,BUF|Keleki Latu
+2026,15,BUF,T.J. Sanders,DE,,None,Shoulder,,Full Participation in Practice,False,Shoulder,0,False,0,0,BUF|T.J. Sanders
+2026,15,CHI,Cam Lewis,S,,None,Ankle,,Did Not Participate In Practice,False,Ankle,2,False,0,2,CHI|Cam Lewis
+2026,15,CHI,D'Andre Swift,RB,,None,Knee,,Full Participation in Practice,False,Knee,0,False,0,0,CHI|D'Andre Swift
+2026,15,CHI,Clark Phillips III,CB,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,CHI|Clark Phillips III
+2026,15,CHI,Austin Booker,DE,,None,Oblique,,Did Not Participate In Practice,False,Oblique,2,False,0,2,CHI|Austin Booker
+2026,15,CHI,Colston Loveland,TE,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,CHI|Colston Loveland
+2026,15,CHI,Ozzy Trapilo,T,,None,Foot,,Did Not Participate In Practice,False,Foot,2,False,0,2,CHI|Ozzy Trapilo
+2026,15,CHI,Hayden Large,TE,,None,Abdomen,,Full Participation in Practice,False,Abdomen,0,False,0,0,CHI|Hayden Large
+2026,15,LAC,David Njoku,TE,,None,Shoulder,,Limited Participation in Practice,False,Shoulder,1,False,0,1,LAC|David Njoku
+2026,15,LAC,Derwin James,S,,None,Hamstring,,Limited Participation in Practice,False,Hamstring,1,False,0,1,LAC|Derwin James
+2026,15,LAC,Daiyan Henley,LB,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,LAC|Daiyan Henley
+2026,15,LAC,Scott Matlock,FB,,None,Illness,,Did Not Participate In Practice,False,Illness,2,False,0,2,LAC|Scott Matlock
+2026,15,LAC,Kimani Vidal,RB,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,LAC|Kimani Vidal
+2026,15,LAC,Tre Harris,WR,,None,Back,,Limited Participation in Practice,False,Back,1,False,0,1,LAC|Tre Harris
+2026,15,LAC,Travis Burke,T,,None,Shoulder,,Limited Participation in Practice,False,Shoulder,1,False,0,1,LAC|Travis Burke
+2026,15,PHI,Jonathan Jones,CB,,None,Ankle,,Limited Participation in Practice,False,Ankle,1,False,0,1,PHI|Jonathan Jones
+2026,15,PHI,Kenny Moore II,CB,,None,Foot,,Full Participation in Practice,False,Foot,0,False,0,0,PHI|Kenny Moore II
+2026,15,PHI,Jake Elliott,K,,None,Abdomen,,Full Participation in Practice,False,Abdomen,0,False,0,0,PHI|Jake Elliott
+2026,15,PHI,Dallas Goedert,TE,,None,Shoulder,,Limited Participation in Practice,False,Shoulder,1,False,0,1,PHI|Dallas Goedert
+2026,15,PHI,Marcus Epps,S,,None,Foot,,Full Participation in Practice,False,Foot,0,False,0,0,PHI|Marcus Epps
+2026,15,PHI,Michael Carter II,CB,,None,Abdomen,,Limited Participation in Practice,False,Abdomen,1,False,0,1,PHI|Michael Carter II
+2026,15,PHI,DeVonta Smith,WR,,None,Glute,,Full Participation in Practice,False,Glute,0,False,0,0,PHI|DeVonta Smith
+2026,15,PHI,Riq Woolen,CB,,None,Quadricep,,Did Not Participate In Practice,False,Quadricep,2,False,0,2,PHI|Riq Woolen
+2026,15,PHI,Jalen Carter,DT,,None,Neck,,Limited Participation in Practice,False,Neck,1,False,0,1,PHI|Jalen Carter
+2026,15,PHI,Moro Ojomo,DT,,None,Elbow,Knee,Full Participation in Practice,False,Elbow + Knee,0,False,0,0,PHI|Moro Ojomo
+2026,15,PHI,Byron Young,DT,,None,Knee,Groin,Full Participation in Practice,False,Knee + Groin,0,False,0,0,PHI|Byron Young
+2026,15,PHI,Kelee Ringo,CB,,None,Hamstring,,Did Not Participate In Practice,False,Hamstring,2,False,0,2,PHI|Kelee Ringo
+2026,15,PHI,Jeremiah Trotter Jr.,LB,,None,Concussion,,Limited Participation in Practice,False,Concussion,1,False,0,1,PHI|Jeremiah Trotter Jr.
+2026,15,PHI,Smael Mondon Jr.,LB,,None,Ankle,,Full Participation in Practice,False,Ankle,0,False,0,0,PHI|Smael Mondon Jr.
+2026,15,PHI,Darius Cooper,WR,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,PHI|Darius Cooper
+2026,15,PHI,Drew Kendall,C,,None,Knee,Heel,Did Not Participate In Practice,False,Knee + Heel,2,False,0,2,PHI|Drew Kendall
+2026,15,PHI,Jihaad Campbell,LB,,None,Knee,Hip,Limited Participation in Practice,False,Knee + Hip,1,False,0,1,PHI|Jihaad Campbell
+2026,15,SEA,DeMarcus Lawrence,LB,,None,Shoulder,,Did Not Participate In Practice,False,Shoulder,2,False,0,2,SEA|DeMarcus Lawrence
+2026,15,SEA,Jarran Reed,DT,,None,Toe,,Limited Participation in Practice,False,Toe,1,False,0,1,SEA|Jarran Reed
+2026,15,SEA,Quenton Nelson,G,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,SEA|Quenton Nelson
+2026,15,SEA,Ernest Jones,LB,,None,Not injury related - resting player,,Limited Participation in Practice,True,none listed,0,True,0,0,SEA|Ernest Jones
+2026,15,SEA,Irvin Charles,WR,,None,Concussion,,Limited Participation in Practice,False,Concussion,1,False,0,1,SEA|Irvin Charles
+2026,15,SEA,Rashid Shaheed,WR,,None,Ankle,,Did Not Participate In Practice,False,Ankle,2,False,0,2,SEA|Rashid Shaheed
+2026,15,SEA,Abraham Lucas,T,,None,Ankle,,Limited Participation in Practice,False,Ankle,1,False,0,1,SEA|Abraham Lucas
+2026,15,SEA,Jaxon Smith-Njigba,WR,,None,Not injury related - resting player,,Did Not Participate In Practice,True,none listed,0,True,0,0,SEA|Jaxon Smith-Njigba
+2026,15,SEA,Patrick O'Connell,LB,,None,Toe,,Full Participation in Practice,False,Toe,0,False,0,0,SEA|Patrick O'Connell
+2026,15,SEA,Ty Okada,S,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,SEA|Ty Okada
+2026,15,SEA,Zach Charbonnet,RB,,None,Not injury related - resting player,,Did Not Participate In Practice,True,none listed,0,True,0,0,SEA|Zach Charbonnet
+2026,15,SEA,Nehemiah Pritchett,CB,,None,Hamstring,,Did Not Participate In Practice,False,Hamstring,2,False,0,2,SEA|Nehemiah Pritchett
+2026,15,SF,Mike Evans,WR,,None,Achilles,,Limited Participation in Practice,False,Achilles,1,False,0,1,SF|Mike Evans
+2026,15,SF,Siran Neal,S,,None,Knee,Foot,Limited Participation in Practice,False,Knee + Foot,1,False,0,1,SF|Siran Neal
+2026,15,SF,Dre Greenlaw,LB,,None,Neck,,Limited Participation in Practice,False,Neck,1,False,0,1,SF|Dre Greenlaw
+2026,15,SF,Luke Gifford,LB,,None,Neck,,Limited Participation in Practice,False,Neck,1,False,0,1,SF|Luke Gifford
+2026,15,SF,Deebo Samuel Sr.,WR,,None,Shoulder,,Limited Participation in Practice,False,Shoulder,1,False,0,1,SF|Deebo Samuel Sr.
+2026,15,SF,Deommodore Lenoir,CB,,None,Knee,,Did Not Participate In Practice,False,Knee,2,False,0,2,SF|Deommodore Lenoir
+2026,15,SF,Garret Wallow,LB,,None,Ankle,,Limited Participation in Practice,False,Ankle,1,False,0,1,SF|Garret Wallow
+2026,15,SF,Mac Jones,QB,,None,Ankle,,Limited Participation in Practice,False,Ankle,1,False,0,1,SF|Mac Jones
+2026,15,SF,Dominick Puni,G,,None,Knee,,Limited Participation in Practice,False,Knee,1,False,0,1,SF|Dominick Puni
+2026,15,SF,Upton Stout,CB,,None,Shoulder,,Limited Participation in Practice,False,Shoulder,1,False,0,1,SF|Upton Stout
